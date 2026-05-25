@@ -1,0 +1,88 @@
+body {
+    background: #f6f8fb;
+    color: #1f2937;
+}
+
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.kpi-card {
+    padding: 1rem 1.1rem;
+    min-height: 110px;
+}
+
+.kpi-label {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.kpi-value {
+    margin-top: 0.45rem;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+canvas {
+    max-height: 320px;
+}
+
+/* Dropzone Styles */
+.dropzone {
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #fafbfc;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropzone:hover {
+    border-color: #3b82f6;
+    background: #eff6ff;
+}
+
+.dropzone.dragover {
+    border-color: #10b981;
+    background: #d1fae5;
+    transform: scale(1.02);
+}
+
+.dropzone-content {
+    pointer-events: none;
+}
+
+.dropzone p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.dropzone small {
+    color: #6b7280;
+}
+
+/* Upload Status */
+.upload-status-success {
+    color: #059669;
+    font-weight: 500;
+}
+
+.upload-status-error {
+    color: #dc2626;
+    font-weight: 500;
+}
+
+.upload-status-loading {
+    color: #2563eb;
+    font-weight: 500;
+}

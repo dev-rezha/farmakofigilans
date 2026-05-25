@@ -1,0 +1,421 @@
+tweet_id_original,tweet_text,created_at,username,obat_target
+sim_2025_0166,"barusan beli parasetamol buat stok rumah, jaga2 kalo butuh",2025-01-04 21:57:06,user_mas_746,parasetamol
+sim_2025_0212,"td minum ibuprofen, malah kerasa muntah + sakit perut, smg cuma efek sementara",2025-01-05 02:11:30,user_student_640,ibuprofen
+sim_2025_0154,aku pasang alarm biar minum parasetamol on time & sesuai dosis,2025-01-05 11:43:13,user_ibu_804,parasetamol
+sim_2025_0380,"aku stop dulu aktivitas, minum ctm seperlunya",2025-01-05 14:01:54,user_ibu_717,ctm
+sim_2025_0126,"habis minum parasetamol, badan kerasa mual, kalo lanjut fix cek dokter",2025-01-06 01:17:47,user_worker_672,parasetamol
+sim_2025_0367,"dr td minum ctm, badan kerasa alergi, sementara minum anget dulu",2025-01-07 04:03:22,user_nakes_730,ctm
+sim_2025_0164,"mlm ini minum parasetamol, badan kerasa nggak enak badan, kucatet dulu reaksinya",2025-01-07 12:57:52,user_ibu_226,parasetamol
+sim_2025_0133,aku nambah parasetamol buat persediaan keluarga bln ini,2025-01-07 23:04:28,user_student_614,parasetamol
+sim_2025_0265,"siang td minum ibuprofen, badan kerasa bengkak, masih kupantau dulu",2025-01-09 21:42:21,user_nakes_476,ibuprofen
+sim_2025_0043,"sore ini minum parasetamol, badan kerasa lemes, smg cuma efek sementara",2025-01-10 07:40:00,user_bpk_370,parasetamol
+sim_2025_0013,"barusan minum parasetamol, malah kerasa diare + pucat, moga besok udahan",2025-01-10 19:22:45,user_worker_713,parasetamol
+sim_2025_0214,"td minum ibuprofen, badan kerasa nggak enak badan, kuliat dulu sambil rebahan",2025-01-11 13:11:52,user_ibu_550,ibuprofen
+sim_2025_0031,"baru aja minum parasetamol, malah kerasa pening + sesak, kalo lanjut fix cek dokter",2025-01-11 23:04:46,user_mbak_567,parasetamol
+sim_2025_0036,"abis minum parasetamol, malah kerasa kliyengan + gatal, sementara minum anget dulu",2025-01-12 03:35:47,user_student_916,parasetamol
+sim_2025_0081,"habis minum parasetamol, badan kerasa biduran, kucatet dulu reaksinya",2025-01-13 18:26:53,user_nakes_111,parasetamol
+sim_2025_0053,"dr td minum parasetamol, badan kerasa sesak, moga gk kenapa2",2025-01-14 06:00:31,user_mbak_693,parasetamol
+sim_2025_0264,"mlm ini minum ibuprofen, badan kerasa lemes, masih kupantau dulu",2025-01-14 16:55:54,user_bpk_960,ibuprofen
+sim_2025_0167,"aku nambah parasetamol buat persediaan keluarga bln ini, ini jadi catetan pribadi dulu",2025-01-16 13:28:57,user_bpk_662,parasetamol
+sim_2025_0079,"siang td minum parasetamol, badan kerasa gatal, moga besok udahan",2025-01-16 17:59:29,user_nakes_940,parasetamol
+sim_2025_0404,"pake ctm pas butuh aja, sisanya jaga kondisi",2025-01-17 14:58:04,user_worker_793,ctm
+sim_2025_0379,"barusan minum ctm, badan kerasa perih lambung, kalo lanjut fix cek dokter",2025-01-17 21:56:31,user_worker_162,ctm
+sim_2025_0336,"td minum ctm, badan kerasa bengkak, sementara minum anget dulu",2025-01-18 05:02:30,user_mbak_260,ctm
+sim_2025_0097,"baru aja minum parasetamol, badan kerasa nyeri lambung, kucatet dulu reaksinya",2025-01-18 07:21:18,user_parent_954,parasetamol
+sim_2025_0246,"abis minum ibuprofen, badan kerasa perih lambung, moga gk kenapa2",2025-01-18 08:53:07,user_student_284,ibuprofen
+sim_2025_0340,"habis minum ctm, badan kerasa muntah, masih kupantau dulu",2025-01-18 09:29:59,user_worker_662,ctm
+sim_2025_0041,"dr td minum parasetamol, badan kerasa ruam, smg cuma efek sementara",2025-01-18 17:59:45,user_mas_339,parasetamol
+sim_2025_0123,"mlm ini minum parasetamol, badan kerasa biduran, moga besok udahan",2025-01-20 06:22:34,user_student_260,parasetamol
+sim_2025_0003,"pagi ini minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan",2025-01-20 09:51:26,user_ibu_577,parasetamol
+sim_2025_0320,"stok ibuprofen di rumah baru kuisi lagi, antisipasi aja",2025-01-20 11:43:03,user_mas_496,ibuprofen
+sim_2025_0215,"sore ini minum ibuprofen, badan kerasa alergi, sementara minum anget dulu",2025-01-23 12:18:05,user_mas_480,ibuprofen
+sim_2025_0397,"barusan minum ctm, badan kerasa nggak enak badan, kucatet dulu reaksinya",2025-01-24 20:02:35,user_nakes_698,ctm
+sim_2025_0108,"td minum parasetamol, badan kerasa pucat, moga gk kenapa2",2025-01-24 21:29:20,user_parent_330,parasetamol
+sim_2025_0383,"baru aja minum ctm, badan kerasa sakit perut, masih kupantau dulu",2025-01-25 08:23:11,user_ibu_736,ctm
+sim_2025_0400,"abis minum ctm, badan kerasa nggak enak badan, smg cuma efek sementara",2025-01-26 12:15:40,user_worker_874,ctm
+sim_2025_0148,"habis minum parasetamol, badan kerasa nggak enak badan, moga besok udahan",2025-01-27 00:27:11,user_worker_67,parasetamol
+sim_2025_0315,"dr td beli ibuprofen buat stok rumah, jaga2 kalo butuh",2025-01-27 16:19:39,user_ibu_575,ibuprofen
+sim_2025_0257,"mlm ini minum ibuprofen, badan kerasa bengkak, kalo lanjut fix cek dokter",2025-01-30 08:34:45,user_mas_89,ibuprofen
+sim_2025_0356,"pagi ini minum ctm, badan kerasa lemes, sementara minum anget dulu",2025-01-30 22:09:37,user_student_550,ctm
+sim_2025_0284,"siang td minum ibuprofen, badan kerasa gatal, kucatet dulu reaksinya",2025-02-01 10:15:14,user_mbak_617,ibuprofen
+sim_2025_0382,"sore ini minum ctm, badan kerasa biduran, moga gk kenapa2",2025-02-01 20:54:09,user_student_632,ctm
+sim_2025_0143,"barusan beli parasetamol buat stok rumah, jaga2 kalo butuh, smg besok udh jauh enakan",2025-02-03 12:33:24,user_mbak_20,parasetamol
+sim_2025_0200,"td minum ibuprofen, malah kerasa biduran + bengkak, smg cuma efek sementara",2025-02-03 17:25:03,user_parent_244,ibuprofen
+sim_2025_0178,"aku nambah parasetamol buat persediaan keluarga bln ini, biar aman aku monitor berkala",2025-02-04 14:02:14,user_parent_980,parasetamol
+sim_2025_0029,"abis minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan",2025-02-04 18:15:48,user_nakes_100,parasetamol
+sim_2025_0100,"habis minum parasetamol, badan kerasa pucat, kalo lanjut fix cek dokter",2025-02-05 15:48:26,user_worker_764,parasetamol
+sim_2025_0338,"dr td minum ctm, malah kerasa muntah + biduran, sementara minum anget dulu",2025-02-07 12:26:00,user_worker_49,ctm
+sim_2025_0361,"mlm ini minum ctm, badan kerasa kliyengan, kucatet dulu reaksinya",2025-02-08 22:40:23,user_mas_845,ctm
+sim_2025_0238,"pagi ini minum ibuprofen, badan kerasa bengkak, moga gk kenapa2",2025-02-09 02:19:50,user_worker_837,ibuprofen
+sim_2025_0222,"siang td minum ibuprofen, badan kerasa ngantuk, masih kupantau dulu",2025-02-10 08:04:13,user_worker_808,ibuprofen
+sim_2025_0159,"sore ini minum parasetamol, badan kerasa nggak enak badan, smg cuma efek sementara",2025-02-10 09:45:51,user_mbak_573,parasetamol
+sim_2025_0005,"barusan minum parasetamol, malah kerasa berdebar + nyeri lambung, moga besok udahan",2025-02-13 07:34:55,user_bpk_223,parasetamol
+sim_2025_0413,"buat mlm ini cukup ctm dulu, terus banyakin tidur",2025-02-13 14:27:13,user_ibu_972,ctm
+sim_2025_0207,"baru aja minum ibuprofen, malah kerasa mual + alergi, kalo lanjut fix cek dokter",2025-02-14 04:08:06,user_nakes_379,ibuprofen
+sim_2025_0185,"abis minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu",2025-02-15 10:37:15,user_mas_776,parasetamol
+sim_2025_0286,"habis minum ibuprofen, badan kerasa lemes, kucatet dulu reaksinya",2025-02-17 11:39:27,user_student_940,ibuprofen
+sim_2025_0158,"dr td beli parasetamol buat stok rumah, jaga2 kalo butuh, aku pending dulu aktivitas berat",2025-02-18 10:05:44,user_nakes_906,parasetamol
+sim_2025_0170,"mlm ini minum parasetamol, badan kerasa nggak enak badan, masih kupantau dulu",2025-02-19 13:02:55,user_mbak_552,parasetamol
+sim_2025_0179,"aku nambah parasetamol buat persediaan keluarga bln ini, kujaga aktivitas biar gk kebablasan",2025-02-20 04:57:20,user_parent_349,parasetamol
+sim_2025_0127,"siang td minum parasetamol, badan kerasa pening, moga besok udahan",2025-02-20 13:09:55,user_parent_385,parasetamol
+sim_2025_0184,"pake parasetamol pas butuh aja, sisanya jaga kondisi, aku update lg kalo ada perubahan",2025-02-22 09:02:27,user_parent_151,parasetamol
+sim_2025_0266,"barusan minum ibuprofen, badan kerasa biduran, kalo lanjut fix cek dokter",2025-02-22 09:06:20,user_mas_466,ibuprofen
+sim_2025_0137,"td minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu",2025-02-23 04:07:17,user_parent_501,parasetamol
+sim_2025_0155,"aku pasang alarm biar minum parasetamol on time & sesuai dosis, aku update lg kalo ada perubahan",2025-02-23 05:11:22,user_mbak_653,parasetamol
+sim_2025_0306,"stok ibuprofen di rumah baru kuisi lagi, antisipasi aja, sementara kuhandle pelan2 dulu",2025-02-23 13:07:37,user_mas_153,ibuprofen
+sim_2025_0323,"habis minum ibuprofen, badan kerasa nggak enak badan, masih kupantau dulu",2025-02-25 08:14:08,user_student_482,ibuprofen
+sim_2025_0276,"dr td minum ibuprofen, badan kerasa iritasi, smg cuma efek sementara",2025-02-25 10:03:15,user_worker_901,ibuprofen
+sim_2025_0145,"mlm ini minum parasetamol, badan kerasa nggak enak badan, moga besok udahan",2025-02-25 16:05:47,user_student_127,parasetamol
+sim_2025_0014,"pagi ini minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, gas recovery pelan2 dulu",2025-02-25 23:45:43,user_student_885,parasetamol
+sim_2025_0090,"siang td minum parasetamol, badan kerasa biduran, kalo lanjut fix cek dokter",2025-02-26 06:43:06,user_ibu_411,parasetamol
+sim_2025_0341,"sore ini minum ctm, badan kerasa iritasi, sementara minum anget dulu",2025-02-26 08:10:57,user_bpk_715,ctm
+sim_2025_0028,"barusan minum parasetamol, malah kerasa muntah + berdebar, kucatet dulu reaksinya",2025-02-28 06:13:40,user_mas_858,parasetamol
+sim_2025_0291,"td minum ibuprofen, badan kerasa pening, moga gk kenapa2",2025-03-01 15:55:29,user_mbak_388,ibuprofen
+sim_2025_0022,"baru aja minum parasetamol, malah kerasa pening + diare, masih kupantau dulu",2025-03-02 17:55:08,user_nakes_892,parasetamol
+sim_2025_0302,"abis minum ibuprofen, badan kerasa nggak enak badan, smg cuma efek sementara, smg besok udh jauh enakan",2025-03-02 23:57:15,user_mbak_84,ibuprofen
+sim_2025_0202,"habis minum ibuprofen, badan kerasa muntah, moga besok udahan",2025-03-03 04:50:28,user_parent_424,ibuprofen
+sim_2025_0348,"aku pake ctm kalo perlu aja, lanjut istirahat dulu",2025-03-03 12:13:13,user_bpk_208,ctm
+sim_2025_0419,"mlm ini minum ctm, badan kerasa nggak enak badan, kalo lanjut fix cek dokter",2025-03-04 09:23:19,user_parent_442,ctm
+sim_2025_0074,"pagi ini minum parasetamol, badan kerasa lemes, sementara minum anget dulu, moga cepet stabil lagi",2025-03-04 09:57:25,user_parent_284,parasetamol
+sim_2025_0171,"stok parasetamol di rumah baru kuisi lagi, antisipasi aja, kujaga aktivitas biar gk kebablasan",2025-03-04 19:14:13,user_bpk_498,parasetamol
+sim_2025_0153,"sore ini minum parasetamol, badan kerasa nggak enak badan, moga gk kenapa2",2025-03-06 22:12:33,user_nakes_640,parasetamol
+sim_2025_0147,"barusan beli parasetamol buat stok rumah, jaga2 kalo butuh, moga cepet stabil lagi",2025-03-07 04:26:11,user_worker_663,parasetamol
+sim_2025_0121,"td minum parasetamol, badan kerasa mual, smg cuma efek sementara",2025-03-07 18:00:38,user_mas_608,parasetamol
+sim_2025_0303,"baru aja minum ibuprofen, badan kerasa nggak enak badan, moga besok udahan",2025-03-07 20:17:28,user_student_716,ibuprofen
+sim_2025_0131,"aku stop dulu aktivitas, minum parasetamol seperlunya, aku update lg kalo ada perubahan",2025-03-09 11:22:35,user_student_420,parasetamol
+sim_2025_0312,"habis minum ibuprofen, badan kerasa nggak enak badan, kalo lanjut fix cek dokter",2025-03-11 02:04:42,user_ibu_729,ibuprofen
+sim_2025_0228,"dr td minum ibuprofen, malah kerasa pening + alergi, sementara minum anget dulu",2025-03-11 20:02:18,user_student_416,ibuprofen
+sim_2025_0135,"mlm ini minum parasetamol, badan kerasa nggak enak badan, kucatet dulu reaksinya, aku update lg kalo ada perubahan",2025-03-12 04:37:32,user_nakes_796,parasetamol
+sim_2025_0068,"pagi ini minum parasetamol, badan kerasa ruam, moga gk kenapa2",2025-03-13 07:37:11,user_worker_860,parasetamol
+sim_2025_0365,"siang td minum ctm, badan kerasa pening, masih kupantau dulu",2025-03-13 11:44:57,user_student_838,ctm
+sim_2025_0037,"sore ini minum parasetamol, badan kerasa nyeri lambung, smg cuma efek sementara",2025-03-14 01:06:56,user_bpk_252,parasetamol
+sim_2025_0219,"barusan minum ibuprofen, malah kerasa sesak + diare, moga besok udahan",2025-03-14 01:32:59,user_worker_592,ibuprofen
+sim_2025_0364,"buat mlm ini cukup ctm dulu, terus banyakin tidur, gas recovery pelan2 dulu",2025-03-15 01:06:55,user_ibu_719,ctm
+sim_2025_0070,"baru aja minum parasetamol, badan kerasa ruam, kalo lanjut fix cek dokter",2025-03-16 18:29:39,user_ibu_457,parasetamol
+sim_2025_0290,"abis minum ibuprofen, badan kerasa perih lambung, sementara minum anget dulu",2025-03-17 06:21:36,user_mbak_281,ibuprofen
+sim_2025_0172,"habis minum parasetamol, badan kerasa nggak enak badan, kucatet dulu reaksinya",2025-03-18 00:08:30,user_mas_836,parasetamol
+sim_2025_0386,"dr td minum ctm, badan kerasa kliyengan, moga gk kenapa2",2025-03-18 22:50:58,user_ibu_10,ctm
+sim_2025_0047,"mlm ini minum parasetamol, badan kerasa pucat, masih kupantau dulu",2025-03-21 08:27:11,user_mbak_699,parasetamol
+sim_2025_0186,"pagi ini minum parasetamol, badan kerasa nggak enak badan, smg cuma efek sementara",2025-03-22 04:44:32,user_nakes_117,parasetamol
+sim_2025_0223,"siang td minum ibuprofen, malah kerasa pusing + iritasi, moga besok udahan",2025-03-22 18:58:34,user_mbak_594,ibuprofen
+sim_2025_0349,"sore ini minum ctm, badan kerasa nggak enak badan, kuliat dulu sambil rebahan",2025-03-24 11:19:12,user_parent_871,ctm
+sim_2025_0181,"barusan beli parasetamol buat stok rumah, jaga2 kalo butuh, smg besok udh jauh enakan, gas recovery pelan2 dulu",2025-03-24 21:20:48,user_worker_593,parasetamol
+sim_2025_0377,"td minum ctm, badan kerasa alergi, sementara minum anget dulu",2025-03-26 16:09:58,user_ibu_259,ctm
+sim_2025_0224,"baru aja minum ibuprofen, malah kerasa pusing + alergi, kucatet dulu reaksinya",2025-03-27 18:51:46,user_nakes_20,ibuprofen
+sim_2025_0208,"abis minum ibuprofen, badan kerasa berdebar, moga gk kenapa2",2025-03-28 16:44:04,user_parent_29,ibuprofen
+sim_2025_0205,"habis minum ibuprofen, badan kerasa alergi, masih kupantau dulu",2025-03-28 23:30:21,user_mbak_793,ibuprofen
+sim_2025_0088,"dr td minum parasetamol, badan kerasa sesak, smg cuma efek sementara",2025-03-29 12:09:34,user_parent_703,parasetamol
+sim_2025_0160,"mlm ini minum parasetamol, badan kerasa nggak enak badan, moga besok udahan, aku pending dulu aktivitas berat",2025-03-29 16:26:39,user_parent_48,parasetamol
+sim_2025_0025,"pagi ini minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, kondisi skrg masih kucek bertahap",2025-03-29 20:31:15,user_nakes_631,parasetamol
+sim_2025_0256,"siang td minum ibuprofen, badan kerasa nyeri lambung, kalo lanjut fix cek dokter",2025-03-30 07:45:58,user_worker_930,ibuprofen
+sim_2025_0366,"sore ini minum ctm, badan kerasa kliyengan, sementara minum anget dulu",2025-03-30 09:11:22,user_mbak_903,ctm
+sim_2025_0139,"barusan beli parasetamol buat stok rumah, jaga2 kalo butuh, aku update lg kalo ada perubahan",2025-04-01 23:13:42,user_mas_487,parasetamol
+sim_2025_0391,"td minum ctm, badan kerasa sesak, moga gk kenapa2",2025-04-03 03:30:54,user_parent_225,ctm
+sim_2025_0250,"baru aja minum ibuprofen, badan kerasa ngantuk, masih kupantau dulu",2025-04-04 17:14:39,user_student_91,ibuprofen
+sim_2025_0103,"abis minum parasetamol, badan kerasa pucat, smg cuma efek sementara",2025-04-05 01:35:15,user_worker_280,parasetamol
+sim_2025_0329,"habis minum ibuprofen, badan kerasa nggak enak badan, moga besok udahan, kujaga aktivitas biar gk kebablasan",2025-04-05 13:48:13,user_student_527,ibuprofen
+sim_2025_0180,"dr td beli parasetamol buat stok rumah, jaga2 kalo butuh, aku pending dulu aktivitas berat, catatan hari ke-8",2025-04-07 11:37:04,user_nakes_186,parasetamol
+sim_2025_0305,"mlm ini minum ibuprofen, badan kerasa nggak enak badan, kalo lanjut fix cek dokter, kondisi skrg masih kucek bertahap",2025-04-08 23:36:57,user_mas_441,ibuprofen
+sim_2025_0410,"aku pasang alarm biar minum ctm on time & sesuai dosis, buat skrg segitu dulu",2025-04-09 01:36:27,user_ibu_669,ctm
+sim_2025_0065,"siang td minum parasetamol, badan kerasa diare, kucatet dulu reaksinya",2025-04-09 03:59:59,user_bpk_643,parasetamol
+sim_2025_0354,"sore ini minum ctm, badan kerasa mual, moga gk kenapa2",2025-04-09 05:35:55,user_mbak_686,ctm
+sim_2025_0016,"barusan minum parasetamol, malah kerasa kliyengan + ruam, masih kupantau dulu",2025-04-12 00:28:32,user_mbak_757,parasetamol
+sim_2025_0032,"td minum parasetamol, malah kerasa lemes + iritasi, smg cuma efek sementara",2025-04-12 01:36:17,user_mas_700,parasetamol
+sim_2025_0060,"baru aja minum parasetamol, badan kerasa mual, moga besok udahan",2025-04-12 14:17:36,user_mas_868,parasetamol
+sim_2025_0282,"aku stop dulu aktivitas, minum ibuprofen seperlunya, biar aman aku monitor berkala",2025-04-14 06:45:05,user_nakes_289,ibuprofen
+sim_2025_0301,"habis minum ibuprofen, badan kerasa nggak enak badan, kalo lanjut fix cek dokter, smg besok udh jauh enakan",2025-04-16 08:50:20,user_bpk_208,ibuprofen
+sim_2025_0261,"dr td minum ibuprofen, badan kerasa bengkak, sementara minum anget dulu",2025-04-17 21:50:04,user_ibu_755,ibuprofen
+sim_2025_0174,"mlm ini minum parasetamol, badan kerasa nggak enak badan, kucatet dulu reaksinya, biar aman aku monitor berkala",2025-04-18 04:20:05,user_mas_348,parasetamol
+sim_2025_0295,"pagi ini minum ibuprofen, badan kerasa sakit perut, moga gk kenapa2",2025-04-18 08:06:12,user_worker_45,ibuprofen
+sim_2025_0233,"siang td minum ibuprofen, malah kerasa biduran + alergi, masih kupantau dulu",2025-04-18 09:12:48,user_ibu_107,ibuprofen
+sim_2025_0406,"sore ini minum ctm, badan kerasa nggak enak badan, smg cuma efek sementara, buat skrg segitu dulu",2025-04-22 18:12:09,user_student_732,ctm
+sim_2025_0044,"barusan minum parasetamol, badan kerasa kliyengan, moga besok udahan",2025-04-23 02:00:54,user_ibu_139,parasetamol
+sim_2025_0415,"buat mlm ini cukup ctm dulu, terus banyakin tidur, kondisi skrg masih kucek bertahap",2025-04-23 22:35:08,user_mas_162,ctm
+sim_2025_0112,"baru aja minum parasetamol, badan kerasa pening, kalo lanjut fix cek dokter",2025-04-24 00:45:32,user_worker_631,parasetamol
+sim_2025_0204,"abis minum ibuprofen, malah kerasa kliyengan + diare, sementara minum anget dulu",2025-04-26 16:39:14,user_worker_556,ibuprofen
+sim_2025_0326,"habis minum ibuprofen, badan kerasa nggak enak badan, kucatet dulu reaksinya, ini jadi catetan pribadi dulu",2025-04-27 03:28:54,user_worker_553,ibuprofen
+sim_2025_0113,"dr td minum parasetamol, badan kerasa diare, moga gk kenapa2",2025-04-27 19:43:30,user_mbak_966,parasetamol
+sim_2025_0055,"mlm ini minum parasetamol, badan kerasa muntah, masih kupantau dulu",2025-04-28 17:39:12,user_mbak_588,parasetamol
+sim_2025_0387,"pagi ini minum ctm, badan kerasa lemes, smg cuma efek sementara",2025-04-29 05:40:24,user_ibu_927,ctm
+sim_2025_0260,"siang td minum ibuprofen, badan kerasa sakit perut, moga besok udahan",2025-04-29 11:32:49,user_nakes_382,ibuprofen
+sim_2025_0343,"sore ini minum ctm, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, gas recovery pelan2 dulu",2025-04-29 13:13:26,user_mas_800,ctm
+sim_2025_0067,"barusan minum parasetamol, badan kerasa muntah, kalo lanjut fix cek dokter",2025-05-01 14:30:40,user_mas_157,parasetamol
+sim_2025_0136,"td minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu, kujaga aktivitas biar gk kebablasan",2025-05-02 15:31:56,user_mas_138,parasetamol
+sim_2025_0049,"baru aja minum parasetamol, badan kerasa sesak, kucatet dulu reaksinya",2025-05-03 04:23:40,user_worker_518,parasetamol
+sim_2025_0061,"abis minum parasetamol, badan kerasa lemes, moga gk kenapa2",2025-05-04 08:48:19,user_mbak_14,parasetamol
+sim_2025_0120,"habis minum parasetamol, badan kerasa pening, masih kupantau dulu",2025-05-04 14:36:35,user_ibu_133,parasetamol
+sim_2025_0162,"dr td beli parasetamol buat stok rumah, jaga2 kalo butuh, smg besok udh jauh enakan",2025-05-05 10:24:15,user_mbak_627,parasetamol
+sim_2025_0350,"mlm ini minum ctm, malah kerasa pusing + alergi, moga besok udahan",2025-05-06 21:57:29,user_parent_962,ctm
+sim_2025_0209,"pagi ini minum ibuprofen, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, biar aman aku monitor berkala",2025-05-07 18:16:22,user_nakes_937,ibuprofen
+sim_2025_0050,"siang td minum parasetamol, badan kerasa perih lambung, kalo lanjut fix cek dokter",2025-05-08 16:28:48,user_bpk_643,parasetamol
+sim_2025_0279,"sore ini minum ibuprofen, badan kerasa nyeri lambung, sementara minum anget dulu",2025-05-08 19:33:13,user_parent_665,ibuprofen
+sim_2025_0287,"barusan minum ibuprofen, badan kerasa mual, kucatet dulu reaksinya",2025-05-09 08:28:43,user_student_462,ibuprofen
+sim_2025_0275,"td minum ibuprofen, badan kerasa alergi, moga gk kenapa2",2025-05-10 13:41:46,user_bpk_59,ibuprofen
+sim_2025_0395,"baru aja minum ctm, badan kerasa nggak enak badan, masih kupantau dulu",2025-05-11 06:07:47,user_ibu_281,ctm
+sim_2025_0059,"abis minum parasetamol, badan kerasa pening, smg cuma efek sementara",2025-05-12 18:52:17,user_mas_615,parasetamol
+sim_2025_0236,"habis minum ibuprofen, badan kerasa pusing, moga besok udahan",2025-05-13 01:49:22,user_mbak_567,ibuprofen
+sim_2025_0058,"aku pake parasetamol kalo perlu aja, lanjut istirahat dulu, aku update lg kalo ada perubahan",2025-05-17 01:56:10,user_mbak_945,parasetamol
+sim_2025_0024,"mlm ini minum parasetamol, malah kerasa pusing + sakit perut, kalo lanjut fix cek dokter",2025-05-17 10:18:56,user_ibu_884,parasetamol
+sim_2025_0283,"pagi ini minum ibuprofen, badan kerasa ngantuk, sementara minum anget dulu",2025-05-17 15:36:09,user_mbak_994,ibuprofen
+sim_2025_0411,"stok ctm di rumah baru kuisi lagi, antisipasi aja, ini jadi catetan pribadi dulu",2025-05-18 07:03:26,user_bpk_961,ctm
+sim_2025_0337,"sore ini minum ctm, malah kerasa diare + ngantuk, moga gk kenapa2",2025-05-18 22:03:08,user_student_452,ctm
+sim_2025_0035,"barusan minum parasetamol, malah kerasa gatal + berdebar, masih kupantau dulu",2025-05-18 23:47:23,user_mbak_876,parasetamol
+sim_2025_0125,"td minum parasetamol, badan kerasa mual, smg cuma efek sementara, ini jadi catetan pribadi dulu",2025-05-21 14:53:54,user_parent_832,parasetamol
+sim_2025_0198,"baru aja minum ibuprofen, malah kerasa ruam + ngantuk, moga besok udahan",2025-05-22 05:20:12,user_ibu_52,ibuprofen
+sim_2025_0300,"aku stop dulu aktivitas, minum ibuprofen seperlunya, aku pending dulu aktivitas berat",2025-05-22 14:11:15,user_worker_447,ibuprofen
+sim_2025_0182,"habis minum parasetamol, badan kerasa nggak enak badan, kalo lanjut fix cek dokter, kondisi skrg masih kucek bertahap",2025-05-22 23:52:49,user_ibu_408,parasetamol
+sim_2025_0299,"dr td minum ibuprofen, badan kerasa nggak enak badan, sementara minum anget dulu",2025-05-24 13:42:52,user_bpk_683,ibuprofen
+sim_2025_0206,"mlm ini minum ibuprofen, badan kerasa mual, kucatet dulu reaksinya",2025-05-24 21:35:58,user_parent_395,ibuprofen
+sim_2025_0030,"pagi ini minum parasetamol, malah kerasa pening + pucat, moga gk kenapa2",2025-05-24 23:16:28,user_mas_269,parasetamol
+sim_2025_0310,"siang td minum ibuprofen, badan kerasa nggak enak badan, masih kupantau dulu",2025-05-25 20:18:35,user_bpk_900,ibuprofen
+sim_2025_0101,"sore ini minum parasetamol, badan kerasa pucat, smg cuma efek sementara",2025-05-26 05:19:10,user_student_439,parasetamol
+sim_2025_0229,"barusan minum ibuprofen, malah kerasa mual + perih lambung, moga besok udahan",2025-05-27 05:43:58,user_mas_262,ibuprofen
+sim_2025_0351,"td minum ctm, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, biar aman aku monitor berkala",2025-05-29 03:11:56,user_student_375,ctm
+sim_2025_0277,"baru aja minum ibuprofen, badan kerasa kliyengan, kalo lanjut fix cek dokter",2025-05-30 07:07:19,user_mas_409,ibuprofen
+sim_2025_0314,"abis minum ibuprofen, badan kerasa nggak enak badan, sementara minum anget dulu, moga cepet stabil lagi",2025-05-31 01:54:11,user_mbak_985,ibuprofen
+sim_2025_0401,"habis minum ctm, badan kerasa nggak enak badan, kucatet dulu reaksinya, kujaga aktivitas biar gk kebablasan",2025-05-31 21:53:51,user_ibu_943,ctm
+sim_2025_0042,"dr td minum parasetamol, badan kerasa nyeri lambung, moga gk kenapa2",2025-06-02 04:10:54,user_ibu_62,parasetamol
+sim_2025_0393,"mlm ini minum ctm, badan kerasa bengkak, masih kupantau dulu",2025-06-03 00:48:19,user_ibu_970,ctm
+sim_2025_0089,"pagi ini minum parasetamol, badan kerasa mual, smg cuma efek sementara",2025-06-03 18:52:38,user_mas_937,parasetamol
+sim_2025_0057,"siang td minum parasetamol, badan kerasa bengkak, moga besok udahan",2025-06-04 06:05:44,user_parent_471,parasetamol
+sim_2025_0002,"sore ini minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, aku update lg kalo ada perubahan",2025-06-05 23:24:19,user_mas_54,parasetamol
+sim_2025_0293,"barusan minum ibuprofen, badan kerasa pucat, kalo lanjut fix cek dokter",2025-06-06 12:05:54,user_parent_45,ibuprofen
+sim_2025_0288,"td minum ibuprofen, badan kerasa mual, sementara minum anget dulu",2025-06-06 19:20:48,user_mas_515,ibuprofen
+sim_2025_0098,"baru aja minum parasetamol, badan kerasa iritasi, kucatet dulu reaksinya",2025-06-06 23:11:37,user_bpk_146,parasetamol
+sim_2025_0105,"abis minum parasetamol, badan kerasa pucat, moga gk kenapa2",2025-06-07 06:29:30,user_mbak_51,parasetamol
+sim_2025_0347,"habis minum ctm, badan kerasa biduran, masih kupantau dulu",2025-06-07 14:45:33,user_ibu_246,ctm
+sim_2025_0227,"dr td minum ibuprofen, badan kerasa iritasi, smg cuma efek sementara, ini jadi catetan pribadi dulu",2025-06-08 03:58:55,user_worker_25,ibuprofen
+sim_2025_0369,"mlm ini minum ctm, badan kerasa sakit perut, moga besok udahan",2025-06-08 17:34:32,user_bpk_227,ctm
+sim_2025_0412,"ctm kupake seperlunya, skrg fokus recovery",2025-06-08 22:15:16,user_student_462,ctm
+sim_2025_0298,"stok ibuprofen di rumah baru kuisi lagi, antisipasi aja, moga cepet stabil lagi",2025-06-10 13:48:26,user_ibu_705,ibuprofen
+sim_2025_0258,"sore ini minum ibuprofen, badan kerasa biduran, sementara minum anget dulu",2025-06-11 01:30:20,user_ibu_202,ibuprofen
+sim_2025_0333,"barusan minum ctm, malah kerasa muntah + berdebar, kucatet dulu reaksinya, ntr malem cek lagi kondisinya",2025-06-11 02:50:08,user_worker_300,ctm
+sim_2025_0334,"td minum ctm, malah kerasa sesak + sakit perut, moga gk kenapa2",2025-06-11 05:59:36,user_parent_380,ctm
+sim_2025_0038,"baru aja minum parasetamol, badan kerasa bengkak, masih kupantau dulu",2025-06-11 11:20:17,user_nakes_160,parasetamol
+sim_2025_0245,"abis minum ibuprofen, badan kerasa alergi, smg cuma efek sementara",2025-06-12 02:42:22,user_mbak_981,ibuprofen
+sim_2025_0328,"habis minum ibuprofen, badan kerasa nggak enak badan, moga besok udahan, ini jadi catetan pribadi dulu",2025-06-12 10:15:56,user_worker_507,ibuprofen
+sim_2025_0072,"aku pake parasetamol kalo perlu aja, lanjut istirahat dulu, biar aman aku monitor berkala",2025-06-13 07:38:43,user_student_617,parasetamol
+sim_2025_0269,"mlm ini minum ibuprofen, badan kerasa biduran, kalo lanjut fix cek dokter",2025-06-13 09:30:57,user_student_450,ibuprofen
+sim_2025_0141,"aku pasang alarm biar minum parasetamol on time & sesuai dosis, ini jadi catetan pribadi dulu",2025-06-13 23:42:58,user_nakes_896,parasetamol
+sim_2025_0241,"siang td minum ibuprofen, badan kerasa bengkak, kucatet dulu reaksinya",2025-06-14 01:59:22,user_mbak_473,ibuprofen
+sim_2025_0130,"sore ini minum parasetamol, badan kerasa berdebar, moga gk kenapa2",2025-06-14 02:34:31,user_bpk_538,parasetamol
+sim_2025_0104,"barusan minum parasetamol, badan kerasa berdebar, masih kupantau dulu",2025-06-14 05:31:34,user_student_706,parasetamol
+sim_2025_0251,"td minum ibuprofen, badan kerasa ruam, smg cuma efek sementara",2025-06-14 22:33:50,user_parent_91,ibuprofen
+sim_2025_0085,"baru aja minum parasetamol, badan kerasa pusing, moga besok udahan",2025-06-15 07:53:18,user_parent_541,parasetamol
+sim_2025_0416,"aku stop dulu aktivitas, minum ctm seperlunya, kondisi skrg masih kucek bertahap",2025-06-15 22:51:53,user_worker_394,ctm
+sim_2025_0289,"habis minum ibuprofen, badan kerasa pening, kalo lanjut fix cek dokter",2025-06-16 14:59:29,user_ibu_616,ibuprofen
+sim_2025_0152,"aku pake parasetamol kalo perlu aja, lanjut istirahat dulu, smg besok udh jauh enakan",2025-06-16 19:47:10,user_bpk_425,parasetamol
+sim_2025_0316,"mlm ini minum ibuprofen, badan kerasa nggak enak badan, kucatet dulu reaksinya, ini jadi catetan pribadi dulu",2025-06-17 23:58:23,user_worker_88,ibuprofen
+sim_2025_0232,"pagi ini minum ibuprofen, badan kerasa lemes, moga gk kenapa2",2025-06-18 04:35:01,user_worker_449,ibuprofen
+sim_2025_0114,"siang td minum parasetamol, badan kerasa biduran, masih kupantau dulu",2025-06-19 01:46:54,user_nakes_256,parasetamol
+sim_2025_0324,"sore ini minum ibuprofen, badan kerasa nggak enak badan, smg cuma efek sementara, moga cepet stabil lagi",2025-06-19 08:19:26,user_nakes_454,ibuprofen
+sim_2025_0237,"barusan minum ibuprofen, malah kerasa ruam + alergi, moga besok udahan",2025-06-19 18:07:44,user_mas_681,ibuprofen
+sim_2025_0248,"buat mlm ini cukup ibuprofen dulu, terus banyakin tidur, aku pending dulu aktivitas berat",2025-06-19 21:16:52,user_student_183,ibuprofen
+sim_2025_0240,"baru aja minum ibuprofen, malah kerasa sesak + alergi, kalo lanjut fix cek dokter",2025-06-19 22:05:15,user_bpk_893,ibuprofen
+sim_2025_0076,"abis minum parasetamol, badan kerasa lemes, sementara minum anget dulu",2025-06-20 19:19:12,user_student_303,parasetamol
+sim_2025_0371,"habis minum ctm, badan kerasa berdebar, kucatet dulu reaksinya",2025-06-21 04:34:21,user_nakes_733,ctm
+sim_2025_0418,"aku pake ctm kalo perlu aja, lanjut istirahat dulu, kondisi skrg masih kucek bertahap",2025-06-21 09:48:13,user_nakes_841,ctm
+sim_2025_0007,"mlm ini minum parasetamol, malah kerasa pusing + sesak, masih kupantau dulu",2025-06-22 06:08:29,user_mbak_852,parasetamol
+sim_2025_0156,"aku nambah parasetamol buat persediaan keluarga bln ini, ntr malem cek lagi kondisinya",2025-06-22 09:03:44,user_parent_159,parasetamol
+sim_2025_0253,"siang td minum ibuprofen, badan kerasa mual, moga besok udahan",2025-06-22 12:46:57,user_mbak_546,ibuprofen
+sim_2025_0271,"pake ibuprofen pas butuh aja, sisanya jaga kondisi, biar aman aku monitor berkala",2025-06-24 14:03:45,user_ibu_989,ibuprofen
+sim_2025_0235,"barusan minum ibuprofen, badan kerasa lemes, kalo lanjut fix cek dokter",2025-06-25 14:26:29,user_student_293,ibuprofen
+sim_2025_0278,"td minum ibuprofen, badan kerasa mual, sementara minum anget dulu, ini jadi catetan pribadi dulu",2025-06-25 19:01:42,user_bpk_946,ibuprofen
+sim_2025_0420,"baru aja minum ctm, badan kerasa nggak enak badan, kucatet dulu reaksinya",2025-06-27 08:28:06,user_parent_275,ctm
+sim_2025_0384,"abis minum ctm, badan kerasa biduran, moga gk kenapa2",2025-06-28 04:42:56,user_mas_784,ctm
+sim_2025_0195,"habis minum ibuprofen, malah kerasa biduran + diare, masih kupantau dulu",2025-06-28 07:29:37,user_mas_131,ibuprofen
+sim_2025_0352,"dr td minum ctm, badan kerasa nyeri lambung, smg cuma efek sementara",2025-06-28 19:38:16,user_nakes_515,ctm
+sim_2025_0066,"mlm ini minum parasetamol, badan kerasa pening, moga besok udahan",2025-06-29 20:35:12,user_mbak_611,parasetamol
+sim_2025_0378,"ctm kupake seperlunya, skrg fokus recovery, kondisi skrg masih kucek bertahap",2025-06-30 08:34:50,user_worker_123,ctm
+sim_2025_0115,"siang td minum parasetamol, badan kerasa nyeri lambung, kalo lanjut fix cek dokter, sementara kuhandle pelan2 dulu",2025-06-30 09:33:20,user_mas_915,parasetamol
+sim_2025_0252,"sore ini minum ibuprofen, badan kerasa lemes, sementara minum anget dulu",2025-06-30 13:18:43,user_bpk_897,ibuprofen
+sim_2025_0274,"barusan minum ibuprofen, badan kerasa alergi, kucatet dulu reaksinya",2025-07-01 17:35:14,user_worker_694,ibuprofen
+sim_2025_0370,"td minum ctm, badan kerasa pucat, moga gk kenapa2, biar aman aku monitor berkala",2025-07-01 19:17:48,user_parent_477,ctm
+sim_2025_0297,"baru aja minum ibuprofen, badan kerasa mual, masih kupantau dulu",2025-07-03 12:22:12,user_student_324,ibuprofen
+sim_2025_0267,"abis minum ibuprofen, badan kerasa sakit perut, smg cuma efek sementara",2025-07-03 20:15:46,user_ibu_721,ibuprofen
+sim_2025_0116,"habis minum parasetamol, badan kerasa sesak, moga besok udahan",2025-07-04 15:21:19,user_parent_181,parasetamol
+sim_2025_0281,"aku pake ibuprofen kalo perlu aja, lanjut istirahat dulu, aku pending dulu aktivitas berat",2025-07-05 00:44:29,user_nakes_257,ibuprofen
+sim_2025_0056,"mlm ini minum parasetamol, badan kerasa pucat, kalo lanjut fix cek dokter",2025-07-05 03:03:04,user_worker_487,parasetamol
+sim_2025_0362,"pagi ini minum ctm, badan kerasa lemes, sementara minum anget dulu, kujaga aktivitas biar gk kebablasan",2025-07-06 07:20:13,user_mas_849,ctm
+sim_2025_0142,"stok parasetamol di rumah baru kuisi lagi, antisipasi aja, ntr malem cek lagi kondisinya",2025-07-07 16:51:45,user_ibu_498,parasetamol
+sim_2025_0084,"sore ini minum parasetamol, badan kerasa sakit perut, moga gk kenapa2",2025-07-07 23:53:37,user_parent_444,parasetamol
+sim_2025_0069,"barusan minum parasetamol, badan kerasa gatal, masih kupantau dulu",2025-07-08 13:28:55,user_mas_299,parasetamol
+sim_2025_0046,"td minum parasetamol, badan kerasa ruam, smg cuma efek sementara, smg besok udh jauh enakan",2025-07-08 14:27:57,user_mbak_108,parasetamol
+sim_2025_0259,"baru aja minum ibuprofen, badan kerasa berdebar, moga besok udahan",2025-07-09 03:44:02,user_student_395,ibuprofen
+sim_2025_0335,"abis minum ctm, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, biar aman aku monitor berkala",2025-07-10 18:06:09,user_student_222,ctm
+sim_2025_0254,"habis minum ibuprofen, badan kerasa berdebar, kalo lanjut fix cek dokter",2025-07-13 23:41:40,user_ibu_541,ibuprofen
+sim_2025_0073,"dr td minum parasetamol, badan kerasa biduran, sementara minum anget dulu",2025-07-15 00:30:26,user_mbak_825,parasetamol
+sim_2025_0392,"mlm ini minum ctm, badan kerasa pening, kucatet dulu reaksinya",2025-07-16 11:24:37,user_worker_771,ctm
+sim_2025_0119,"pagi ini minum parasetamol, badan kerasa pusing, moga gk kenapa2",2025-07-19 00:00:43,user_mas_61,parasetamol
+sim_2025_0389,"siang td minum ctm, badan kerasa nyeri lambung, masih kupantau dulu",2025-07-19 17:19:00,user_parent_923,ctm
+sim_2025_0230,"sore ini minum ibuprofen, malah kerasa pucat + perih lambung, smg cuma efek sementara",2025-07-21 12:00:12,user_student_626,ibuprofen
+sim_2025_0213,"barusan minum ibuprofen, malah kerasa mual + diare, moga besok udahan",2025-07-22 02:30:32,user_parent_514,ibuprofen
+sim_2025_0094,"td minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, aku update lg kalo ada perubahan",2025-07-23 00:41:30,user_ibu_987,parasetamol
+sim_2025_0102,"baru aja minum parasetamol, badan kerasa ngantuk, kalo lanjut fix cek dokter",2025-07-23 11:32:51,user_bpk_787,parasetamol
+sim_2025_0196,"abis minum ibuprofen, malah kerasa ruam + gatal, sementara minum anget dulu",2025-07-23 13:15:13,user_parent_924,ibuprofen
+sim_2025_0075,"habis minum parasetamol, badan kerasa muntah, kucatet dulu reaksinya",2025-07-25 10:02:00,user_mas_374,parasetamol
+sim_2025_0001,"dr td minum parasetamol, badan kerasa pucat, moga gk kenapa2",2025-07-25 20:19:43,user_ibu_390,parasetamol
+sim_2025_0226,"mlm ini minum ibuprofen, badan kerasa muntah, masih kupantau dulu, gas recovery pelan2 dulu",2025-07-26 00:55:44,user_student_379,ibuprofen
+sim_2025_0355,"pagi ini minum ctm, badan kerasa alergi, smg cuma efek sementara",2025-07-26 18:02:18,user_worker_68,ctm
+sim_2025_0360,"siang td minum ctm, badan kerasa bengkak, moga besok udahan, kujaga aktivitas biar gk kebablasan",2025-07-28 01:12:27,user_worker_150,ctm
+sim_2025_0096,"pake parasetamol pas butuh aja, sisanya jaga kondisi, aku pending dulu aktivitas berat",2025-07-28 04:48:06,user_nakes_349,parasetamol
+sim_2025_0110,"barusan minum parasetamol, badan kerasa sakit perut, kalo lanjut fix cek dokter",2025-07-29 06:16:53,user_nakes_352,parasetamol
+sim_2025_0051,"td minum parasetamol, badan kerasa perih lambung, sementara minum anget dulu",2025-07-29 13:45:55,user_bpk_323,parasetamol
+sim_2025_0285,"baru aja minum ibuprofen, badan kerasa lemes, kucatet dulu reaksinya",2025-07-29 14:07:40,user_mas_987,ibuprofen
+sim_2025_0403,"abis minum ctm, badan kerasa nggak enak badan, moga gk kenapa2",2025-07-30 06:56:08,user_worker_348,ctm
+sim_2025_0177,"habis minum parasetamol, badan kerasa nggak enak badan, masih kupantau dulu, sementara kuhandle pelan2 dulu",2025-07-30 20:47:08,user_parent_142,parasetamol
+sim_2025_0011,"dr td minum parasetamol, malah kerasa berdebar + lemes, smg cuma efek sementara",2025-08-01 04:36:43,user_nakes_587,parasetamol
+sim_2025_0199,"mlm ini minum ibuprofen, malah kerasa ruam + iritasi, moga besok udahan",2025-08-01 09:24:18,user_bpk_728,ibuprofen
+sim_2025_0231,"pagi ini minum ibuprofen, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, biar aman aku monitor berkala, catatan hari ke-25",2025-08-01 10:04:47,user_nakes_843,ibuprofen
+sim_2025_0296,"siang td minum ibuprofen, badan kerasa sakit perut, kalo lanjut fix cek dokter",2025-08-02 18:42:48,user_parent_255,ibuprofen
+sim_2025_0134,"sore ini minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu",2025-08-03 18:59:42,user_mas_157,parasetamol
+sim_2025_0026,"barusan minum parasetamol, badan kerasa ngantuk, kucatet dulu reaksinya",2025-08-05 12:38:03,user_worker_742,parasetamol
+sim_2025_0318,"td minum ibuprofen, badan kerasa nggak enak badan, moga gk kenapa2",2025-08-06 00:20:46,user_nakes_246,ibuprofen
+sim_2025_0087,"baru aja minum parasetamol, badan kerasa lemes, masih kupantau dulu",2025-08-06 11:43:42,user_parent_199,parasetamol
+sim_2025_0149,"abis minum parasetamol, badan kerasa nggak enak badan, smg cuma efek sementara, buat skrg segitu dulu",2025-08-06 15:49:29,user_mbak_190,parasetamol
+sim_2025_0311,"habis minum ibuprofen, badan kerasa nggak enak badan, moga besok udahan, ntr malem cek lagi kondisinya",2025-08-09 03:11:29,user_student_395,ibuprofen
+sim_2025_0052,"aku pake parasetamol kalo perlu aja, lanjut istirahat dulu, aku update lg kalo ada perubahan, catatan hari ke-6",2025-08-09 08:05:46,user_student_990,parasetamol
+sim_2025_0273,"mlm ini minum ibuprofen, badan kerasa pening, kalo lanjut fix cek dokter",2025-08-10 12:37:55,user_ibu_986,ibuprofen
+sim_2025_0268,"pagi ini minum ibuprofen, badan kerasa ruam, sementara minum anget dulu",2025-08-13 09:37:14,user_student_346,ibuprofen
+sim_2025_0372,"siang td minum ctm, badan kerasa muntah, kucatet dulu reaksinya",2025-08-13 13:40:28,user_nakes_334,ctm
+sim_2025_0015,"sore ini minum parasetamol, malah kerasa kliyengan + alergi, moga gk kenapa2",2025-08-15 09:37:38,user_worker_210,parasetamol
+sim_2025_0394,"barusan minum ctm, badan kerasa kliyengan, masih kupantau dulu",2025-08-17 19:46:28,user_ibu_982,ctm
+sim_2025_0244,"td minum ibuprofen, badan kerasa sakit perut, smg cuma efek sementara",2025-08-18 05:12:09,user_parent_210,ibuprofen
+sim_2025_0242,"baru aja minum ibuprofen, badan kerasa lemes, moga besok udahan",2025-08-19 17:40:04,user_ibu_636,ibuprofen
+sim_2025_0063,"abis minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, gas recovery pelan2 dulu",2025-08-21 11:04:23,user_ibu_356,parasetamol
+sim_2025_0111,"habis minum parasetamol, badan kerasa nyeri lambung, kalo lanjut fix cek dokter",2025-08-22 11:24:54,user_nakes_546,parasetamol
+sim_2025_0132,"dr td minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu, buat skrg segitu dulu",2025-08-23 21:02:15,user_worker_181,parasetamol
+sim_2025_0017,"mlm ini minum parasetamol, badan kerasa diare, kucatet dulu reaksinya",2025-08-24 04:26:42,user_student_821,parasetamol
+sim_2025_0118,"pagi ini minum parasetamol, badan kerasa perih lambung, moga gk kenapa2",2025-08-25 02:51:27,user_bpk_584,parasetamol
+sim_2025_0390,"siang td minum ctm, badan kerasa kliyengan, masih kupantau dulu",2025-08-26 08:55:37,user_parent_253,ctm
+sim_2025_0368,"sore ini minum ctm, badan kerasa lemes, smg cuma efek sementara, smg besok udh jauh enakan",2025-08-27 00:01:16,user_student_274,ctm
+sim_2025_0217,"barusan minum ibuprofen, badan kerasa muntah, moga besok udahan",2025-08-27 11:52:58,user_mbak_234,ibuprofen
+sim_2025_0221,"td minum ibuprofen, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, sementara kuhandle pelan2 dulu",2025-08-28 23:48:55,user_mas_727,ibuprofen
+sim_2025_0021,"baru aja minum parasetamol, malah kerasa sakit perut + iritasi, kalo lanjut fix cek dokter",2025-08-29 04:20:42,user_worker_349,parasetamol
+sim_2025_0398,"abis minum ctm, badan kerasa nggak enak badan, sementara minum anget dulu, moga cepet stabil lagi, catatan hari ke-24",2025-08-29 13:09:13,user_nakes_243,ctm
+sim_2025_0106,"habis minum parasetamol, badan kerasa iritasi, kucatet dulu reaksinya",2025-08-31 04:03:32,user_worker_439,parasetamol
+sim_2025_0409,"dr td beli ctm buat stok rumah, jaga2 kalo butuh, aku pending dulu aktivitas berat, catatan hari ke-26",2025-09-01 18:51:38,user_nakes_133,ctm
+sim_2025_0157,"mlm ini minum parasetamol, badan kerasa nggak enak badan, masih kupantau dulu, moga cepet stabil lagi",2025-09-01 19:07:22,user_student_756,parasetamol
+sim_2025_0054,"pagi ini minum parasetamol, badan kerasa kliyengan, smg cuma efek sementara",2025-09-05 08:28:06,user_bpk_973,parasetamol
+sim_2025_0071,"siang td minum parasetamol, badan kerasa muntah, moga besok udahan",2025-09-05 14:27:19,user_nakes_156,parasetamol
+sim_2025_0359,"pake ctm pas butuh aja, sisanya jaga kondisi, kondisi skrg masih kucek bertahap",2025-09-08 23:49:26,user_mas_429,ctm
+sim_2025_0192,"barusan minum ibuprofen, badan kerasa alergi, kalo lanjut fix cek dokter",2025-09-09 04:32:48,user_mbak_22,ibuprofen
+sim_2025_0190,"td minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu, ntr malem cek lagi kondisinya",2025-09-10 09:01:31,user_ibu_832,parasetamol
+sim_2025_0033,"baru aja minum parasetamol, malah kerasa mual + nyeri lambung, kucatet dulu reaksinya",2025-09-10 12:27:57,user_nakes_56,parasetamol
+sim_2025_0023,"abis minum parasetamol, badan kerasa pening, moga gk kenapa2",2025-09-11 06:56:17,user_mbak_725,parasetamol
+sim_2025_0357,"habis minum ctm, badan kerasa bengkak, masih kupantau dulu",2025-09-12 02:27:56,user_mbak_848,ctm
+sim_2025_0375,"dr td minum ctm, badan kerasa pusing, smg cuma efek sementara",2025-09-12 08:57:34,user_ibu_500,ctm
+sim_2025_0272,"mlm ini minum ibuprofen, badan kerasa berdebar, moga besok udahan",2025-09-12 12:58:51,user_student_442,ibuprofen
+sim_2025_0034,"pagi ini minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, gas recovery pelan2 dulu, aku pending dulu aktivitas berat",2025-09-13 05:46:49,user_worker_48,parasetamol
+sim_2025_0294,"siang td minum ibuprofen, badan kerasa mual, kalo lanjut fix cek dokter",2025-09-13 13:18:26,user_ibu_211,ibuprofen
+sim_2025_0327,"sore ini minum ibuprofen, badan kerasa nggak enak badan, sementara minum anget dulu, buat skrg segitu dulu",2025-09-15 14:57:34,user_student_227,ibuprofen
+sim_2025_0018,"barusan minum parasetamol, badan kerasa gatal, kucatet dulu reaksinya",2025-09-17 22:38:45,user_worker_332,parasetamol
+sim_2025_0078,"td minum parasetamol, badan kerasa iritasi, moga gk kenapa2",2025-09-18 12:06:24,user_bpk_704,parasetamol
+sim_2025_0092,"baru aja minum parasetamol, badan kerasa biduran, masih kupantau dulu",2025-09-19 15:09:24,user_student_515,parasetamol
+sim_2025_0363,"abis minum ctm, badan kerasa alergi, smg cuma efek sementara, smg besok udh jauh enakan",2025-09-21 11:38:16,user_mas_802,ctm
+sim_2025_0176,"habis minum parasetamol, badan kerasa nggak enak badan, moga besok udahan, aku update lg kalo ada perubahan",2025-09-22 11:10:26,user_parent_100,parasetamol
+sim_2025_0304,"aku pake ibuprofen kalo perlu aja, lanjut istirahat dulu, biar aman aku monitor berkala, catatan hari ke-19",2025-09-23 21:49:31,user_mas_268,ibuprofen
+sim_2025_0008,"mlm ini minum parasetamol, badan kerasa diare, kalo lanjut fix cek dokter",2025-09-26 09:39:09,user_mas_785,parasetamol
+sim_2025_0045,"pagi ini minum parasetamol, badan kerasa pusing, sementara minum anget dulu",2025-09-26 12:42:16,user_ibu_152,parasetamol
+sim_2025_0216,"siang td minum ibuprofen, malah kerasa berdebar + perih lambung, kucatet dulu reaksinya",2025-09-30 02:34:58,user_mas_32,ibuprofen
+sim_2025_0201,"sore ini minum ibuprofen, malah kerasa pucat + alergi, moga gk kenapa2",2025-10-02 16:18:36,user_mas_791,ibuprofen
+sim_2025_0004,"barusan minum parasetamol, malah kerasa pusing + sakit perut, masih kupantau dulu",2025-10-03 08:10:51,user_bpk_814,parasetamol
+sim_2025_0064,"td minum parasetamol, badan kerasa kliyengan, smg cuma efek sementara",2025-10-05 12:09:47,user_parent_918,parasetamol
+sim_2025_0161,"baru aja minum parasetamol, badan kerasa nggak enak badan, moga besok udahan, ntr malem cek lagi kondisinya",2025-10-05 20:37:18,user_worker_414,parasetamol
+sim_2025_0408,"aku stop dulu aktivitas, minum ctm seperlunya, kondisi skrg masih kucek bertahap, aku update lg kalo ada perubahan",2025-10-06 01:26:33,user_mas_848,ctm
+sim_2025_0191,"habis minum ibuprofen, badan kerasa muntah, kalo lanjut fix cek dokter",2025-10-07 10:27:35,user_parent_243,ibuprofen
+sim_2025_0163,"dr td beli parasetamol buat stok rumah, jaga2 kalo butuh, smg besok udh jauh enakan, catatan hari ke-2",2025-10-07 15:12:05,user_nakes_259,parasetamol
+sim_2025_0331,"mlm ini minum ctm, badan kerasa biduran, kucatet dulu reaksinya",2025-10-09 15:42:26,user_student_723,ctm
+sim_2025_0308,"aku nambah ibuprofen buat persediaan keluarga bln ini, biar aman aku monitor berkala, catatan hari ke-4",2025-10-10 03:05:09,user_student_138,ibuprofen
+sim_2025_0019,"siang td minum parasetamol, malah kerasa pucat + alergi, masih kupantau dulu",2025-10-10 05:28:59,user_parent_388,parasetamol
+sim_2025_0197,"sore ini minum ibuprofen, malah kerasa muntah + pusing, smg cuma efek sementara",2025-10-10 14:33:14,user_ibu_806,ibuprofen
+sim_2025_0319,"aku pake ibuprofen kalo perlu aja, lanjut istirahat dulu, kujaga aktivitas biar gk kebablasan",2025-10-11 13:38:37,user_mbak_910,ibuprofen
+sim_2025_0414,"buat mlm ini cukup ctm dulu, terus banyakin tidur, gas recovery pelan2 dulu, aku pending dulu aktivitas berat",2025-10-13 22:32:57,user_ibu_975,ctm
+sim_2025_0144,"aku nambah parasetamol buat persediaan keluarga bln ini, moga cepet stabil lagi",2025-10-15 13:57:30,user_worker_508,parasetamol
+sim_2025_0353,"abis minum ctm, malah kerasa perih lambung + bengkak, sementara minum anget dulu",2025-10-15 20:47:01,user_bpk_174,ctm
+sim_2025_0358,"habis minum ctm, badan kerasa ruam, kucatet dulu reaksinya",2025-10-18 11:04:17,user_worker_152,ctm
+sim_2025_0396,"dr td minum ctm, badan kerasa nggak enak badan, moga gk kenapa2",2025-10-19 10:15:07,user_mas_678,ctm
+sim_2025_0225,"mlm ini minum ibuprofen, malah kerasa pusing + nyeri lambung, masih kupantau dulu",2025-10-19 14:39:57,user_parent_152,ibuprofen
+sim_2025_0138,"aku nambah parasetamol buat persediaan keluarga bln ini, ntr malem cek lagi kondisinya, smg besok udh jauh enakan",2025-10-19 17:01:28,user_worker_508,parasetamol
+sim_2025_0239,"siang td minum ibuprofen, malah kerasa ruam + gatal, moga besok udahan",2025-10-20 10:22:53,user_bpk_616,ibuprofen
+sim_2025_0146,"pake parasetamol pas butuh aja, sisanya jaga kondisi, biar aman aku monitor berkala, catatan hari ke-16",2025-10-21 14:56:25,user_ibu_269,parasetamol
+sim_2025_0117,"barusan minum parasetamol, badan kerasa kliyengan, kalo lanjut fix cek dokter",2025-10-23 12:43:36,user_mas_981,parasetamol
+sim_2025_0189,"td minum parasetamol, badan kerasa nggak enak badan, sementara minum anget dulu, ini jadi catetan pribadi dulu",2025-10-23 17:08:39,user_ibu_874,parasetamol
+sim_2025_0140,"aku nambah parasetamol buat persediaan keluarga bln ini, biar aman aku monitor berkala, kujaga aktivitas biar gk kebablasan",2025-10-24 19:17:21,user_bpk_863,parasetamol
+sim_2025_0332,"abis minum ctm, malah kerasa biduran + berdebar, moga gk kenapa2",2025-10-25 03:53:35,user_mas_96,ctm
+sim_2025_0346,"habis minum ctm, malah kerasa sakit perut + bengkak, masih kupantau dulu",2025-10-25 05:12:34,user_worker_773,ctm
+sim_2025_0194,"dr td minum ibuprofen, badan kerasa nyeri lambung, smg cuma efek sementara, buat skrg segitu dulu",2025-10-26 18:39:25,user_student_607,ibuprofen
+sim_2025_0270,"mlm ini minum ibuprofen, badan kerasa pusing, moga besok udahan",2025-10-26 19:49:29,user_student_224,ibuprofen
+sim_2025_0083,"parasetamol kupake seperlunya, skrg fokus recovery, aku update lg kalo ada perubahan",2025-10-27 11:39:26,user_student_538,parasetamol
+sim_2025_0342,"siang td minum ctm, badan kerasa ruam, kalo lanjut fix cek dokter",2025-10-28 17:48:59,user_nakes_368,ctm
+sim_2025_0048,"sore ini minum parasetamol, badan kerasa pening, sementara minum anget dulu",2025-10-29 12:10:02,user_parent_218,parasetamol
+sim_2025_0091,"barusan minum parasetamol, badan kerasa diare, kucatet dulu reaksinya",2025-10-30 13:11:39,user_worker_677,parasetamol
+sim_2025_0321,"td minum ibuprofen, badan kerasa nggak enak badan, moga gk kenapa2, sementara kuhandle pelan2 dulu",2025-10-30 22:57:06,user_mas_347,ibuprofen
+sim_2025_0249,"baru aja minum ibuprofen, badan kerasa berdebar, masih kupantau dulu",2025-10-31 02:22:09,user_nakes_84,ibuprofen
+sim_2025_0402,"stok ctm di rumah baru kuisi lagi, antisipasi aja, moga cepet stabil lagi, catatan hari ke-3",2025-10-31 04:10:43,user_nakes_532,ctm
+sim_2025_0006,"habis minum parasetamol, malah kerasa pening + ngantuk, moga besok udahan",2025-11-01 22:39:50,user_mbak_575,parasetamol
+sim_2025_0322,"aku pake ibuprofen kalo perlu aja, lanjut istirahat dulu, aku pending dulu aktivitas berat, catatan hari ke-5",2025-11-06 00:21:49,user_mas_626,ibuprofen
+sim_2025_0405,"mlm ini minum ctm, badan kerasa nggak enak badan, kalo lanjut fix cek dokter, moga cepet stabil lagi",2025-11-06 17:18:31,user_ibu_833,ctm
+sim_2025_0325,"aku pasang alarm biar minum ibuprofen on time & sesuai dosis, buat skrg segitu dulu, catatan hari ke-7",2025-11-07 03:26:58,user_mbak_786,ibuprofen
+sim_2025_0345,"siang td minum ctm, malah kerasa biduran + ngantuk, kucatet dulu reaksinya",2025-11-07 03:34:58,user_student_905,ctm
+sim_2025_0080,"sore ini minum parasetamol, badan kerasa ngantuk, moga gk kenapa2",2025-11-07 13:24:06,user_bpk_317,parasetamol
+sim_2025_0124,"barusan minum parasetamol, badan kerasa sakit perut, masih kupantau dulu",2025-11-10 08:19:43,user_parent_356,parasetamol
+sim_2025_0399,"td minum ctm, badan kerasa nggak enak badan, smg cuma efek sementara",2025-11-12 18:53:32,user_ibu_908,ctm
+sim_2025_0086,"baru aja minum parasetamol, badan kerasa alergi, moga besok udahan",2025-11-13 03:52:41,user_mas_701,parasetamol
+sim_2025_0183,"aku stop dulu aktivitas, minum parasetamol seperlunya, biar aman aku monitor berkala, catatan hari ke-13",2025-11-13 11:45:19,user_bpk_515,parasetamol
+sim_2025_0317,"habis minum ibuprofen, badan kerasa nggak enak badan, kalo lanjut fix cek dokter, smg besok udh jauh enakan, gas recovery pelan2 dulu",2025-11-13 17:36:58,user_student_211,ibuprofen
+sim_2025_0040,"dr td minum parasetamol, badan kerasa muntah, sementara minum anget dulu",2025-11-14 16:25:17,user_mbak_394,parasetamol
+sim_2025_0220,"mlm ini minum ibuprofen, badan kerasa pening, kucatet dulu reaksinya, kujaga aktivitas biar gk kebablasan",2025-11-14 23:00:13,user_nakes_614,ibuprofen
+sim_2025_0168,"pagi ini minum parasetamol, badan kerasa nggak enak badan, moga gk kenapa2",2025-11-15 13:53:18,user_mas_202,parasetamol
+sim_2025_0039,"siang td minum parasetamol, badan kerasa pening, masih kupantau dulu, kondisi skrg masih kucek bertahap",2025-11-16 21:00:23,user_nakes_254,parasetamol
+sim_2025_0280,"sore ini minum ibuprofen, badan kerasa ruam, smg cuma efek sementara",2025-11-17 07:44:49,user_bpk_144,ibuprofen
+sim_2025_0203,"barusan minum ibuprofen, malah kerasa kliyengan + nyeri lambung, moga besok udahan",2025-11-17 11:10:38,user_student_710,ibuprofen
+sim_2025_0107,"td minum parasetamol, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, aku update lg kalo ada perubahan, catatan hari ke-21",2025-11-17 19:23:01,user_ibu_566,parasetamol
+sim_2025_0388,"baru aja minum ctm, badan kerasa pening, kalo lanjut fix cek dokter, sementara kuhandle pelan2 dulu",2025-11-19 04:13:23,user_nakes_375,ctm
+sim_2025_0373,"abis minum ctm, badan kerasa pucat, sementara minum anget dulu",2025-11-20 09:51:56,user_student_362,ctm
+sim_2025_0247,"habis minum ibuprofen, badan kerasa lemes, kucatet dulu reaksinya, aku update lg kalo ada perubahan",2025-11-21 06:39:19,user_student_930,ibuprofen
+sim_2025_0330,"dr td beli ibuprofen buat stok rumah, jaga2 kalo butuh, sementara kuhandle pelan2 dulu",2025-11-21 23:01:08,user_bpk_416,ibuprofen
+sim_2025_0376,"mlm ini minum ctm, badan kerasa berdebar, masih kupantau dulu",2025-11-22 01:36:51,user_student_940,ctm
+sim_2025_0344,"pagi ini minum ctm, badan kerasa berdebar, smg cuma efek sementara",2025-11-23 08:35:59,user_parent_526,ctm
+sim_2025_0095,"siang td minum parasetamol, badan kerasa muntah, moga besok udahan, biar aman aku monitor berkala",2025-11-24 01:46:46,user_ibu_122,parasetamol
+sim_2025_0243,"sore ini minum ibuprofen, badan kerasa nggak enak badan, kuliat dulu sambil rebahan, aku pending dulu aktivitas berat",2025-11-25 01:33:32,user_mas_419,ibuprofen
+sim_2025_0339,"barusan minum ctm, malah kerasa berdebar + nyeri lambung, kalo lanjut fix cek dokter",2025-11-26 20:24:31,user_nakes_282,ctm
+sim_2025_0010,"td minum parasetamol, badan kerasa perih lambung, sementara minum anget dulu, kujaga aktivitas biar gk kebablasan",2025-11-28 23:30:23,user_nakes_349,parasetamol
+sim_2025_0129,"baru aja minum parasetamol, badan kerasa pening, kucatet dulu reaksinya",2025-11-29 08:41:23,user_mbak_619,parasetamol
+sim_2025_0009,"abis minum parasetamol, malah kerasa biduran + alergi, moga gk kenapa2",2025-11-29 11:39:22,user_bpk_362,parasetamol
+sim_2025_0082,"habis minum parasetamol, badan kerasa ngantuk, masih kupantau dulu",2025-11-29 13:51:27,user_parent_372,parasetamol
+sim_2025_0093,"dr td minum parasetamol, badan kerasa sakit perut, smg cuma efek sementara",2025-12-04 01:11:21,user_ibu_571,parasetamol
+sim_2025_0234,"mlm ini minum ibuprofen, malah kerasa pening + iritasi, moga besok udahan",2025-12-04 16:36:48,user_student_151,ibuprofen
+sim_2025_0165,"aku pasang alarm biar minum parasetamol on time & sesuai dosis, sementara kuhandle pelan2 dulu",2025-12-05 05:07:05,user_mbak_414,parasetamol
+sim_2025_0150,"stok parasetamol di rumah baru kuisi lagi, antisipasi aja, gas recovery pelan2 dulu",2025-12-05 20:29:41,user_mas_269,parasetamol
+sim_2025_0374,"sore ini minum ctm, badan kerasa perih lambung, sementara minum anget dulu",2025-12-06 19:30:50,user_worker_359,ctm
+sim_2025_0218,"barusan minum ibuprofen, badan kerasa ngantuk, kucatet dulu reaksinya, kujaga aktivitas biar gk kebablasan",2025-12-07 13:57:40,user_ibu_632,ibuprofen
+sim_2025_0211,"td minum ibuprofen, badan kerasa gatal, moga gk kenapa2",2025-12-08 16:24:58,user_student_358,ibuprofen
+sim_2025_0169,"baru aja minum parasetamol, badan kerasa nggak enak badan, masih kupantau dulu, kondisi skrg masih kucek bertahap",2025-12-09 10:37:37,user_bpk_185,parasetamol
+sim_2025_0381,"abis minum ctm, badan kerasa berdebar, smg cuma efek sementara",2025-12-09 23:16:02,user_parent_591,ctm
+sim_2025_0077,"habis minum parasetamol, badan kerasa pucat, moga besok udahan",2025-12-10 22:18:50,user_mbak_866,parasetamol
+sim_2025_0255,"aku pake ibuprofen kalo perlu aja, lanjut istirahat dulu, aku update lg kalo ada perubahan, catatan hari ke-18",2025-12-11 17:42:05,user_bpk_958,ibuprofen
+sim_2025_0407,"mlm ini minum ctm, badan kerasa nggak enak badan, kalo lanjut fix cek dokter, buat skrg segitu dulu",2025-12-14 03:51:37,user_bpk_678,ctm
+sim_2025_0417,"aku nambah ctm buat persediaan keluarga bln ini, smg besok udh jauh enakan",2025-12-15 01:55:57,user_mbak_624,ctm
+sim_2025_0027,"siang td minum parasetamol, badan kerasa lemes, kucatet dulu reaksinya",2025-12-17 12:10:30,user_nakes_479,parasetamol
+sim_2025_0187,"sore ini minum parasetamol, badan kerasa nggak enak badan, moga gk kenapa2, sementara kuhandle pelan2 dulu",2025-12-18 01:34:23,user_mbak_39,parasetamol
+sim_2025_0122,"barusan minum parasetamol, badan kerasa ruam, masih kupantau dulu",2025-12-18 16:29:36,user_student_196,parasetamol
+sim_2025_0188,"td minum parasetamol, badan kerasa nggak enak badan, smg cuma efek sementara, moga cepet stabil lagi",2025-12-19 10:22:30,user_mbak_218,parasetamol
+sim_2025_0193,"baru aja minum ibuprofen, malah kerasa muntah + pusing, moga besok udahan",2025-12-19 10:30:26,user_bpk_15,ibuprofen
+sim_2025_0062,"aku stop dulu aktivitas, minum parasetamol seperlunya, aku pending dulu aktivitas berat, catatan hari ke-26",2025-12-19 22:46:27,user_mas_751,parasetamol
+sim_2025_0385,"habis minum ctm, badan kerasa diare, kalo lanjut fix cek dokter",2025-12-20 08:49:31,user_bpk_524,ctm
+sim_2025_0109,"dr td minum parasetamol, badan kerasa muntah, sementara minum anget dulu, kujaga aktivitas biar gk kebablasan",2025-12-20 10:41:24,user_nakes_723,parasetamol
+sim_2025_0309,"mlm ini minum ibuprofen, badan kerasa nggak enak badan, kucatet dulu reaksinya, ntr malem cek lagi kondisinya",2025-12-21 09:18:32,user_parent_622,ibuprofen
+sim_2025_0263,"pagi ini minum ibuprofen, badan kerasa iritasi, moga gk kenapa2",2025-12-23 00:57:59,user_bpk_509,ibuprofen
+sim_2025_0012,"siang td minum parasetamol, malah kerasa mual + kliyengan, masih kupantau dulu",2025-12-23 11:52:19,user_worker_855,parasetamol
+sim_2025_0210,"sore ini minum ibuprofen, badan kerasa iritasi, smg cuma efek sementara",2025-12-25 08:43:22,user_ibu_294,ibuprofen
+sim_2025_0151,"aku pake parasetamol kalo perlu aja, lanjut istirahat dulu, ini jadi catetan pribadi dulu",2025-12-25 15:07:01,user_mas_231,parasetamol
+sim_2025_0099,"buat mlm ini cukup parasetamol dulu, terus banyakin tidur, biar aman aku monitor berkala",2025-12-26 04:35:44,user_bpk_431,parasetamol
+sim_2025_0128,"baru aja minum parasetamol, badan kerasa pucat, kalo lanjut fix cek dokter",2025-12-27 14:21:48,user_nakes_391,parasetamol
+sim_2025_0292,"abis minum ibuprofen, badan kerasa perih lambung, sementara minum anget dulu, ini jadi catetan pribadi dulu",2025-12-27 18:03:54,user_mas_605,ibuprofen
+sim_2025_0262,"habis minum ibuprofen, badan kerasa nyeri lambung, kucatet dulu reaksinya",2025-12-28 03:17:30,user_bpk_194,ibuprofen
+sim_2025_0020,"dr td minum parasetamol, malah kerasa sakit perut + nyeri lambung, moga gk kenapa2",2025-12-29 00:20:09,user_mbak_324,parasetamol
+sim_2025_0313,"mlm ini minum ibuprofen, badan kerasa nggak enak badan, masih kupantau dulu, kondisi skrg masih kucek bertahap",2025-12-31 12:22:30,user_mas_699,ibuprofen
+sim_2025_0175,"aku nambah parasetamol buat persediaan keluarga bln ini, kujaga aktivitas biar gk kebablasan, buat skrg segitu dulu",2025-12-31 12:55:32,user_ibu_978,parasetamol
+sim_2025_0173,"stok parasetamol di rumah baru kuisi lagi, antisipasi aja, ntr malem cek lagi kondisinya, catatan hari ke-14",2025-12-31 19:18:34,user_bpk_689,parasetamol
+sim_2025_0307,"pake ibuprofen pas butuh aja, sisanya jaga kondisi, aku update lg kalo ada perubahan, catatan hari ke-15",2025-12-31 20:55:12,user_mbak_548,ibuprofen

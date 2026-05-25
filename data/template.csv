@@ -1,0 +1,4 @@
+tweet_id_original,tweet_text,created_at,obat_target,tweet_text_cleaned,tweet_text_preprocessed,label_sistem,gejala_terdeteksi,kata_kunci_temporal,is_verified,label_manual
+example_000001,"Setelah minum parasetamol, kepala saya pusing dan mual muntah",2026-01-15,Parasetamol,,,,,,,,,
+example_000002,"Ibuprofen bikin perih di ulu hati, jadi ngerasa nggak enak badan",2026-01-16,Ibuprofen,,,,,,,,,
+example_000003,"Minum CTM tadi malam, paginya masih ngantuk dan lemes banget",2026-01-17,CTM,,,,,,,,,
