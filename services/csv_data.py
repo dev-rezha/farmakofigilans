@@ -752,6 +752,41 @@ def process_uploaded_csv(file_path: str) -> tuple[bool, str, int]:
         return False, f"Error memproses file: {str(e)}", 0
 
 
+def get_dataset_summary() -> Dict[str, Any]:
+    """
+    Get dataset summary for research table.
+    Counts: total crawled, relevant (ESO), not relevant (Non-ESO).
+    """
+    df = _load_csv()
+    if df.empty:
+        return {
+            "total_crawled": 0,
+            "relevan": 0,
+            "tidak_relevan": 0,
+            "persentase_relevan": 0,
+            "persentase_tidak_relevan": 0
+        }
+    
+    # Use primary label (manual > system)
+    df["primary_label"] = df.apply(_get_primary_label, axis=1)
+    
+    total_crawled = int(len(df))
+    relevan = int((df["primary_label"] == "ESO").sum())
+    tidak_relevan = int((df["primary_label"] == "Non-ESO").sum())
+    
+    # Calculate percentages
+    persentase_relevan = float(round((relevan / total_crawled) * 100, 2)) if total_crawled > 0 else 0
+    persentase_tidak_relevan = float(round((tidak_relevan / total_crawled) * 100, 2)) if total_crawled > 0 else 0
+    
+    return {
+        "total_crawled": total_crawled,
+        "relevan": relevan,
+        "tidak_relevan": tidak_relevan,
+        "persentase_relevan": persentase_relevan,
+        "persentase_tidak_relevan": persentase_tidak_relevan
+    }
+
+
 def get_csv_summary() -> Dict[str, Any]:
     """Get summary of current CSV data."""
     df = _load_csv()

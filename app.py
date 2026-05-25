@@ -14,6 +14,7 @@ from services.csv_data import (
     get_unique_obats,
     process_uploaded_csv,
     get_csv_summary,
+    get_dataset_summary,
     initialize_default_data,
 )
 from services.export_excel import build_dashboard_workbook
@@ -73,9 +74,12 @@ def export_excel():
         karakteristik = get_karakteristik(obat)
         gejala = get_gejala_populer(obat, top_n)
         kinerja = get_kinerja_sistem(obat)
+        tren_postingan = get_tren_postingan_bulanan(obat)
+        evaluasi_model = get_evaluasi_model(obat)
+        dataset_summary = get_dataset_summary()
 
         output = BytesIO()
-        build_dashboard_workbook(output, karakteristik, gejala, kinerja)
+        build_dashboard_workbook(output, karakteristik, gejala, kinerja, tren_postingan, evaluasi_model, dataset_summary)
         output.seek(0)
 
         filename = f"farmakovigilans_dashboard_{datetime.now().strftime('%Y%m%d_%H%M%S')}.xlsx"
@@ -174,6 +178,16 @@ def data_obats():
         return jsonify({"obats": obats})
     except Exception as e:
         return jsonify({"error": f"Gagal mengambil daftar obat: {str(e)}"}), 500
+
+
+@app.route("/api/dataset/summary")
+def dataset_summary():
+    """Get dataset summary for research table."""
+    try:
+        summary = get_dataset_summary()
+        return jsonify(summary)
+    except Exception as e:
+        return jsonify({"error": f"Gagal mengambil dataset summary: {str(e)}"}), 500
 
 
 if __name__ == "__main__":

@@ -13,7 +13,7 @@ def _write_table(workbook, worksheet, headers, rows):
             worksheet.write(r_idx, c_idx, val, cell_fmt)
 
 
-def build_dashboard_workbook(output_stream, karakteristik, gejala, kinerja):
+def build_dashboard_workbook(output_stream, karakteristik, gejala, kinerja, tren_postingan=None, evaluasi_model=None, dataset_summary=None):
     workbook = xlsxwriter.Workbook(output_stream, {"in_memory": True})
 
     # Sheet 1 - Karakteristik
@@ -87,5 +87,76 @@ def build_dashboard_workbook(output_stream, karakteristik, gejala, kinerja):
             chart3.add_series(chart_series)
         chart3.set_title({"name": "Perbandingan Metrik Kinerja"})
         ws3.insert_chart("G2", chart3)
+
+    # Sheet 4 - Tren Postingan Bulanan
+    if tren_postingan:
+        ws4 = workbook.add_worksheet("Tren Postingan Bulanan")
+        headers4 = ["bulan", "total_postingan", "total_eso", "total_non_eso", "total_unlabeled"]
+        rows4 = [
+            [d.get("bulan"), d.get("total_postingan", 0), d.get("total_eso", 0), d.get("total_non_eso", 0), d.get("total_unlabeled", 0)]
+            for d in tren_postingan
+        ]
+        _write_table(workbook, ws4, headers4, rows4)
+        ws4.set_column(0, 0, 15)
+        ws4.set_column(1, 4, 18)
+
+        if rows4:
+            chart4 = workbook.add_chart({"type": "column"})
+            chart4.add_series(
+                {
+                    "name": "ESO",
+                    "categories": ["Tren Postingan Bulanan", 1, 0, len(rows4), 0],
+                    "values": ["Tren Postingan Bulanan", 1, 2, len(rows4), 2],
+                    "fill": {"color": "#f59e0b"},
+                }
+            )
+            chart4.add_series(
+                {
+                    "name": "Non-ESO",
+                    "categories": ["Tren Postingan Bulanan", 1, 0, len(rows4), 0],
+                    "values": ["Tren Postingan Bulanan", 1, 3, len(rows4), 3],
+                    "fill": {"color": "#3b82f6"},
+                }
+            )
+            chart4.set_title({"name": "Tren Postingan Bulanan (ESO vs Non-ESO)"})
+            ws4.insert_chart("G2", chart4)
+
+    # Sheet 5 - Evaluasi Model
+    if evaluasi_model:
+        ws5 = workbook.add_worksheet("Evaluasi Model")
+        headers5 = ["obat_target", "TP", "TN", "FP", "FN", "Total", "Accuracy", "Precision", "Sensitivity", "F1 Score"]
+        rows5 = [
+            [
+                d.get("obat_target"),
+                d.get("tp", 0),
+                d.get("tn", 0),
+                d.get("fp", 0),
+                d.get("fn", 0),
+                d.get("total", 0),
+                float(d.get("accuracy", 0) or 0),
+                float(d.get("precision", 0) or 0),
+                float(d.get("sensitivity", 0) or 0),
+                float(d.get("f1_score", 0) or 0),
+            ]
+            for d in evaluasi_model
+        ]
+        _write_table(workbook, ws5, headers5, rows5)
+        ws5.set_column(0, 0, 15)
+        ws5.set_column(1, 6, 10)
+        ws5.set_column(7, 9, 12)
+
+    # Sheet 6 - Dataset Penelitian
+    if dataset_summary:
+        ws6 = workbook.add_worksheet("Dataset Penelitian")
+        headers6 = ["No", "Keterangan", "Jumlah"]
+        rows6 = [
+            [1, "Total tweet hasil crawling", dataset_summary.get("total_crawled", 0)],
+            [2, "Tweet relevan (ESO)", dataset_summary.get("relevan", 0)],
+            [3, "Tweet tidak relevan (Non-ESO)", dataset_summary.get("tidak_relevan", 0)],
+        ]
+        _write_table(workbook, ws6, headers6, rows6)
+        ws6.set_column(0, 0, 5)
+        ws6.set_column(1, 1, 40)
+        ws6.set_column(2, 2, 15)
 
     workbook.close()

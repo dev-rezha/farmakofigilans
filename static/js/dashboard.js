@@ -40,6 +40,9 @@ async function loadDashboard() {
             data.kpi.persentase_eso,
         );
 
+        // Load dataset summary table
+        await loadDatasetSummary();
+
         const tbody = document.querySelector('#tableKarakteristik tbody');
         tbody.innerHTML = '';
         data.karakteristik.forEach((row) => {
@@ -204,6 +207,51 @@ function renderKinerjaChart(rows) {
             scales: { y: { beginAtZero: true, max: 1 } },
         },
     });
+}
+
+async function loadDatasetSummary() {
+    try {
+        const res = await fetch('/api/dataset/summary');
+        if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+        }
+        const data = await res.json();
+
+        const tbody = document.querySelector('#tableDatasetPenelitian tbody');
+        tbody.innerHTML = '';
+
+        const rows = [
+            {
+                no: 1,
+                keterangan: 'Total tweet hasil crawling',
+                jumlah: numberFormat(data.total_crawled),
+            },
+            {
+                no: 2,
+                keterangan: 'Tweet relevan (ESO)',
+                jumlah: numberFormat(data.relevan),
+            },
+            {
+                no: 3,
+                keterangan: 'Tweet tidak relevan (Non-ESO)',
+                jumlah: numberFormat(data.tidak_relevan),
+            },
+        ];
+
+        rows.forEach((row) => {
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td>${row.no}</td>
+                <td>${row.keterangan}</td>
+                <td>${row.jumlah}</td>
+            `;
+            tbody.appendChild(tr);
+        });
+    } catch (error) {
+        console.error('Failed to load dataset summary:', error);
+        const tbody = document.querySelector('#tableDatasetPenelitian tbody');
+        tbody.innerHTML = '<tr><td colspan="3">Gagal memuat data</td></tr>';
+    }
 }
 
 async function loadDataSummary() {
