@@ -13,8 +13,8 @@ def _write_table(workbook, worksheet, headers, rows):
             worksheet.write(r_idx, c_idx, val, cell_fmt)
 
 
-def build_dashboard_workbook(output_stream, karakteristik, gejala, kinerja, tren_postingan=None, evaluasi_model=None, dataset_summary=None):
-    workbook = xlsxwriter.Workbook(output_stream, {"in_memory": True})
+def build_dashboard_workbook(output_stream, karakteristik, gejala, kinerja, tren_postingan=None, evaluasi_model=None, dataset_summary=None, raw_data=None):
+    workbook = xlsxwriter.Workbook(output_stream, {"in_memory": True, "nan_inf_to_errors": True})
 
     # Sheet 1 - Karakteristik
     ws1 = workbook.add_worksheet("Karakteristik")
@@ -158,5 +158,54 @@ def build_dashboard_workbook(output_stream, karakteristik, gejala, kinerja, tren
         ws6.set_column(0, 0, 5)
         ws6.set_column(1, 1, 40)
         ws6.set_column(2, 2, 15)
+
+    # Sheet 7 - Data Table (Raw Data)
+    if raw_data:
+        ws7 = workbook.add_worksheet("Data Table")
+        headers7 = [
+            "No",
+            "Tweet ID Original",
+            "Tweet Text",
+            "Created At",
+            "Obat Target",
+            "Tweet Cleaned",
+            "Tweet Preprocessed",
+            "Label Sistem",
+            "Label Manual",
+            "Gejala Terdeteksi",
+            "Kata Kunci Temporal",
+            "Is Verified"
+        ]
+        rows7 = []
+        for idx, row in enumerate(raw_data, start=1):
+            rows7.append([
+                idx,
+                row.get("tweet_id_original", ""),
+                row.get("tweet_text", ""),
+                row.get("created_at", ""),
+                row.get("obat_target", ""),
+                row.get("tweet_text_cleaned", ""),
+                row.get("tweet_text_preprocessed", ""),
+                row.get("label_sistem", ""),
+                row.get("label_manual", ""),
+                row.get("gejala_terdeteksi", ""),
+                row.get("kata_kunci_temporal", ""),
+                "Yes" if row.get("is_verified") else "No"
+            ])
+        _write_table(workbook, ws7, headers7, rows7)
+        ws7.set_column(0, 0, 5)  # No
+        ws7.set_column(1, 1, 18)  # Tweet ID
+        ws7.set_column(2, 2, 50)  # Tweet Text
+        ws7.set_column(3, 3, 18)  # Created At
+        ws7.set_column(4, 4, 12)  # Obat Target
+        ws7.set_column(5, 5, 50)  # Tweet Cleaned
+        ws7.set_column(6, 6, 50)  # Tweet Preprocessed
+        ws7.set_column(7, 7, 12)  # Label Sistem
+        ws7.set_column(8, 8, 12)  # Label Manual
+        ws7.set_column(9, 9, 30)  # Gejala Terdeteksi
+        ws7.set_column(10, 10, 30)  # Kata Kunci Temporal
+        ws7.set_column(11, 11, 10)  # Is Verified
+        # Freeze header row
+        ws7.freeze_panes(1, 0)
 
     workbook.close()

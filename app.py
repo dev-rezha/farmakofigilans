@@ -16,6 +16,8 @@ from services.csv_data import (
     get_csv_summary,
     get_dataset_summary,
     initialize_default_data,
+    get_all_raw_data,
+    fill_mock_label_manual,
 )
 from services.export_excel import build_dashboard_workbook
 
@@ -77,9 +79,10 @@ def export_excel():
         tren_postingan = get_tren_postingan_bulanan(obat)
         evaluasi_model = get_evaluasi_model(obat)
         dataset_summary = get_dataset_summary()
+        raw_data = get_all_raw_data(obat)
 
         output = BytesIO()
-        build_dashboard_workbook(output, karakteristik, gejala, kinerja, tren_postingan, evaluasi_model, dataset_summary)
+        build_dashboard_workbook(output, karakteristik, gejala, kinerja, tren_postingan, evaluasi_model, dataset_summary, raw_data)
         output.seek(0)
 
         filename = f"farmakovigilans_dashboard_{datetime.now().strftime('%Y%m%d_%H%M%S')}.xlsx"
